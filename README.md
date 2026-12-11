@@ -1,4 +1,4 @@
-# CIFAR-10 Image Classifier – CNN with PyTorch
+# Machine Learning Image Classifier
 
 Machine learning project with the goal of building, from scratch, a **Convolutional Neural Network (CNN)** capable of classifying images from the **CIFAR-10** dataset into 10 different categories.
 
@@ -42,12 +42,12 @@ The dataset is downloaded automatically by `torchvision` into the `data/` folder
 ## Repository structure
 
 ```
-.
 ├── exploration.ipynb   # Data exploration and analysis
 ├── dataset.py          # Data preparation (DataLoaders)
 ├── model.py            # CNN architecture
 ├── train.py            # Neural network training
 ├── evaluate.py         # Model evaluation
+├── .gitignore          # Files ignored by Git (dataset, model weights, cache)
 └── README.md
 ```
 
@@ -130,13 +130,6 @@ Random guessing among 10 classes would give 10%, so the network clearly learned.
 
 > `evaluate.py` needs `modelo.pth` to exist, so always run `train.py` first.
 
-## Possible improvements
-
-- Add more `Conv2d → ReLU → MaxPool2d` blocks (remember to adjust the input size of the `Linear` layer).
-- Add `BatchNorm2d` and `Dropout`.
-- Normalize the images with `transforms.Normalize`.
-- Apply data augmentation (`RandomHorizontalFlip`, `RandomCrop`).
-- Show per-class accuracy and a confusion matrix in `evaluate.py`.
 
 ## Context
 
